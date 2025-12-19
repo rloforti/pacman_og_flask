@@ -1,0 +1,5 @@
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Noto Sans";background:#0f172a;color:#e2e8f0;display:grid;place-items:center}
+.container{max-width:840px;padding:24px;text-align:center}
+canvas{background:#0b1220;border:2px solid #334155;border-radius:10px;box-shadow:0 10px 28px rgba(0,0,0,0.35);display:block;margin:10px auto}
+.hud{margin-top:10px;display:flex;gap:16px;justify-content:center;font-weight:600}
+.tips{opacity:.85;font-size:.95rem}
